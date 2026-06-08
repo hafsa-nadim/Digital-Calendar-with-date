@@ -1,0 +1,63 @@
+/* style.css */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    color: white;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+}
+
+.clock-box h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.clock-box p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.calendar {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.days-of-week {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 0.8rem;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.calendar-days div {
+    padding: 8px;
+    font-size: 0.9rem;
+}
+
+/* Highlight today's date */
+.today {
+    background: #ff4757;
+    border-radius: 50%;
+    font-weight: bold;
+}
